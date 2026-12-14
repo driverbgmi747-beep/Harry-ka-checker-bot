@@ -196,7 +196,7 @@ def get_hi2_status(email):
     
     mx = mx_list[0]
     
-    attempts = 5
+    attempts = 10
     taken_count = 0
     available_count = 0
     last_code = None
@@ -229,9 +229,9 @@ def get_hi2_status(email):
         if i < attempts - 1:
             time.sleep(0.4)
 
-    if taken_count >= 3:
+    if taken_count >= 8:
         return "🔴 <b>Taken</b>"
-    elif available_count >= 3:
+    elif available_count >= 8:
         return "🟢 <b>Available</b>"
     else:
         if taken_count > available_count:
