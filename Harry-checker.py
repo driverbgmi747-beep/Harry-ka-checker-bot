@@ -206,9 +206,9 @@ def get_hi2_status(email):
         # ✅ सिर्फ 250 और 550:
         # 250 = पहले से बना हुआ (Taken)
         # 550 = मौजूद नहीं / बन सकता है (Available)
-        if c1 == 250:
+        if c1 == 550:
             return "🔴 <b>Taken</b>"
-        elif c1 == 550:
+        elif c1 == 250:
             return "🟢 <b>Available</b>"
         else:
             return f"❓ <b>Unknown ({c1})</b>"
